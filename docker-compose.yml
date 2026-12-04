@@ -1,0 +1,19 @@
+services:
+  web:
+    build: .
+    image: nehah10/web-notes-app:1.0
+    container_name: notes-compose
+    ports:
+      - "8080:5000"
+    volumes:
+      - notes-data:/data
+    networks:
+      - notes-network
+    restart: unless-stopped
+
+volumes:
+  notes-data:
+
+networks:
+  notes-network:
+    driver: bridge
