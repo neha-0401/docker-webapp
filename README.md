@@ -38,4 +38,4 @@ Open:
     http://localhost:8080
 
 ## Docker Hub
-YOUR_DOCKERHUB_USERNAME/web-notes-app:1.0
+nehah10/web-notes-app:1.0
